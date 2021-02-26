@@ -112,3 +112,6 @@ https://github.com/Kittipong-savisai/Assignment-1/blob/main/image_jenkins/20py.J
 
 ![](https://github.com/Kittipong-savisai/Assignment-1/blob/main/image_jenkins/25%20ro.JPG)
 
+**-ติดตั้งและตั้งต่า Robot framework plugin ให้สามารถดูผลลัพธ์การทดสอบของ Robot framework ได้**
+
+![](https://github.com/Kittipong-savisai/Assignment-1/blob/main/image_jenkins/26.JPG)
