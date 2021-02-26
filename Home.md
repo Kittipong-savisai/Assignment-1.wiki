@@ -87,7 +87,7 @@ welcome to the Assignment-1
 
 -เลือก Pipeline แบบฟังก์ชั่น Pipeline script from SCM
 
-https://github.com/Kittipong-savisai/Assignment-1/blob/main/image_jenkins/20py.JPG
+![](https://github.com/Kittipong-savisai/Assignment-1/blob/main/image_jenkins/20py.JPG)
 
 -Jenkins สามารถ Compile code ได้
 
